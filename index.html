@@ -1,22 +1,108 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>animus-ada-21 | Independent Developer</title>
-  <style>
-    body{font-family:system-ui,sans-serif;max-width:640px;margin:48px auto;padding:0 16px;line-height:1.6;color:#222}
-    h1{margin-bottom:0}
-  </style>
-</head>
-<body>
-  <h1>animus-ada-21</h1>
-  <p>Independent developer</p>
-  <h2>Current project</h2>
-  <p>A game set in Japan around 1980 where characters act as independent agents. I am working on an early text-only prototype.</p>
-  <h2>Links</h2>
-  <p><a href="https://github.com/animus-ada-21">GitHub: animus-ada-21</a></p>
-  <h2>Contact</h2>
-  <p><a href="mailto:contact@rslink.bid">contact@rslink.bid</a></p>
-</body>
-</html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="ANIMUS Labs explores memory, trust and autonomous virtual people in Project ENISHI, a simulation set in a Japanese café in 1979.">
+<title>ANIMUS Labs | Project ENISHI</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#faf5e9;color:#183d37;font:16px/1.85 system-ui,sans-serif}
+:lang(ja) [lang=en],html[lang=en] [lang=ja]{display:none}
+header,footer,section{width:min(1120px,88%);margin:auto}
+header,footer{display:flex;justify-content:space-between;align-items:center;padding:22px 0;gap:14px;flex-wrap:wrap}
+header{border-bottom:1px solid #b7b6a6}strong{font: bold 23px Georgia;letter-spacing:.04em}
+button{color:inherit;background:none;font:inherit;border:none;cursor:pointer;padding:4px 10px}
+button[aria-pressed=true]{border-bottom:2px solid #ad4428;color:#93341d}
+section{padding:64px 0;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:6%}
+h1,h2{font-family:Georgia,"Yu Mincho",serif;font-weight:500;line-height:1.4;text-wrap:balance;margin:18px 0}
+h1{font-size:clamp(32px,4.1vw,62px)}h2{font-size:clamp(25px,2.5vw,40px)}
+small{font:bold 12px/1.6 system-ui;letter-spacing:.14em;color:#973e24}
+svg{width:100%;display:block}article{background:#143e38;color:#fff7e8}article small{color:#f7bf83}
+p{margin:14px 0}footer{border-top:1px solid #b7b6a6;font-size:14px}a{color:inherit;text-underline-offset:5px}
+@media(max-width:760px){section{grid-template-columns:1fr;gap:20px;padding:34px 0}strong{font-size:19px}button{font-size:14px}}
+html{scroll-padding-top:20px}body{margin:0}a:hover{color:#b85a37}
+header strong{display:flex;align-items:center;gap:12px}strong:before{content:'';display:block;width:26px;height:30px;border-radius:26px 26px 0 0;background:linear-gradient(90deg,#a04429 45%,transparent 45% 55%,#a04429 55%);border-bottom:4px solid #183d37}
+header nav,.links{display:flex;align-items:center;gap:20px;font-size:14px}header a{text-decoration:none}nav button{padding:5px 3px}
+h1{letter-spacing:-.035em;line-height:1.22}h1:lang(ja){line-height:1.52}
+main>section:first-child{padding:54px 0 68px}main>section:first-child a{display:inline-block;margin-top:15px;background:#163e38;color:#fff8eb;padding:10px 20px;text-decoration:none;border-radius:2px}
+main>section:first-child a:hover{background:#943f29}
+main>section:first-child svg{border-radius:50% 50% 3px 3px / 14% 14% 3px 3px}
+article section{padding-bottom:30px}article aside{width:min(1120px,88%);margin:auto;padding:16px 0 56px}
+details{border-top:1px solid #b6ad96;padding:14px 0}summary{cursor:pointer;font-weight:600}
+article details{border-color:#64817a}article details p{max-width:820px}
+table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+th,td{text-align:right;padding:10px 6px;border-bottom:1px solid #c7c3b2}th:first-child,td:first-child{text-align:left}
+caption{text-align:left;color:#88452c;font-weight:600;padding-bottom:8px}
+#plan{border-top:1px solid #b7b6a6;align-items:start}
+#contact{background:#eadcc5;padding:4px 0}#contact a{overflow-wrap:anywhere}
+#contact section{padding:38px 0}footer{border:none}
+@media(max-width:900px){header{display:grid;grid-template-columns:1fr auto}.links{grid-row:2;grid-column:1/-1;justify-content:space-between;gap:10px;flex-wrap:wrap}header nav{gap:12px}}
+@media(max-width:760px){main>section:first-child{padding:32px 0}h1{font-size:clamp(30px,8.5vw,46px)}.links{font-size:13px}header strong{gap:6px}article aside{padding-bottom:32px}article section{padding-bottom:4px}td,th{padding:9px 3px;font-size:13px}}
+</style>
+<body><header><strong>ANIMUS Labs</strong>
+<div class="links"><a href="#cafe">ENISHI</a><a href="#research"><span lang="ja">研究結果</span><span lang="en">Research</span></a><a href="#plan"><span lang="ja">開発計画</span><span lang="en">Roadmap</span></a><a href="#contact"><span lang="ja">連絡先</span><span lang="en">Contact</span></a></div>
+<nav aria-label="Language"><button aria-pressed="false" onclick="language('ja')">日本語</button><button aria-pressed="true" onclick="language('en')">English</button></nav></header>
+<main>
+<section>
+<div><small>PROJECT ENISHI　/　INDEPENDENT R&amp;D</small>
+<div lang="ja"><h1>人が暮らす。<br>縁が町をつくる。</h1><p>誰と出会い、何を覚え、次にどう振る舞うか。Project ENISHIは、人格・感情・記憶・思考を結びつけ、一人ひとりの選択から社会が形づくられる過程を探る個人研究です。</p><a href="#cafe">純喫茶での実験を読む ↓</a></div>
+<div lang="en"><h1>From virtual people to a living town.</h1><p>How does a conversation today change what someone does tomorrow? I’m building Project ENISHI, a game prototype about memory, trust and everyday life in Japan in 1979.</p><a href="#cafe">Explore the café experiment ↓</a></div></div>
+<svg viewBox="0 0 500 440" aria-hidden="true">
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#d77348"/><stop offset="1" stop-color="#f8d28e"/></linearGradient></defs>
+<path fill="#173e38" d="M0 0H500V440H0Z"/>
+<path fill="url(#sky)" d="M38 321V153a130 130 0 0 1 260 0v168Z"/>
+<circle fill="#ffeca9" cx="200" cy="181" r="53"/>
+<path fill="#965340" d="M38 248v-60h44v-18h34v58h28v-22h36v44h50v-29h68v100H38Z"/>
+<path fill="#274d43" d="M38 273l66-33 51 33v48H38Zm112 48v-44h48v-17l53-26 47 26v61Z"/>
+<path stroke="#173e38" stroke-width="9" d="M166 22v300M38 157h260"/>
+<path stroke="#d9ab71" stroke-width="2" d="M400 0v82M0 337h500"/>
+<path fill="#ffda91" d="M384 82h32l49 62H335Z"/><ellipse cx="400" cy="144" rx="65" ry="9" fill="#fff1bb"/>
+<path fill="#b35a39" d="M0 353h500v87H0Z"/><ellipse cx="318" cy="386" rx="131" ry="18" fill="#73362b"/>
+<ellipse cx="310" cy="369" rx="108" ry="12" fill="#ffdfa7"/>
+<ellipse cx="381" cy="322" rx="26" ry="21" stroke="#fff2d6" stroke-width="10" fill="none"/>
+<path fill="#fff2d6" d="M244 297h132q-4 70-66 70t-66-70"/><ellipse cx="310" cy="297" rx="66" ry="13" fill="#ffe2ac"/><ellipse cx="310" cy="300" rx="58" ry="9" fill="#4a2923"/>
+<path fill="none" stroke="#ffedbf" stroke-width="3" d="M313 266c28-25-26-37 3-69M335 269c24-20-17-29 5-49"/>
+<text x="24" y="416" font-family="Georgia" font-size="16" letter-spacing="3" fill="#fff1d7">1979  /  09  /  25      17:10</text></svg>
+</section>
+<article id="cafe"><section>
+<div><small>01　KOMOREBI　/　1979</small>
+<h2 lang="ja">昨日の約束を、<br>今日も守れるか。</h2><h2 lang="en">Will a promise made yesterday hold today?</h2></div>
+<div lang="ja"><p>東京で写真の仕事をしたい由紀。店主の修一にだけ夢を打ち明け、父には内緒にしてほしいと頼みます。常連の玲子はまだ店の外です。</p><p>次の勤務日、玲子が由紀の様子を尋ねたら、修一はどう答えるでしょう。誰が何を知っているか、交わした約束を覚えているかを確かめるための研究シナリオです。</p></div>
+<div lang="en"><p>Yuki dreams of working in photography in Tokyo. She confides in Shuichi, the café owner, and asks him to keep it from her father. Reiko, a regular, is still outside.</p><p>On the next shift, Reiko asks about Yuki. How will Shuichi respond? This proposed scenario tests who knows what and whether a commitment survives another encounter.</p></div>
+</section>
+<aside><details><summary><span lang="ja">試行記録を読む　17:11:57 — 17:12:14</span><span lang="en">Read a trial excerpt　17:11:57 — 17:12:14</span></summary>
+<div lang="ja"><p>別の自由進行試験の抜粋です。由紀が東京で写真の仕事をするために貯金していると話しました。</p><p>17:12:04　修一「えっと、写真の仕事か……。上京するんですね。それって、本当の夢ですか？」</p><p>17:12:07　由紀「うん……本当です。」（冒頭抜粋）</p><p>17:12:14　修一「写真の仕事か。上京するんですね。それって、本当の夢ですか？」</p></div>
+<div lang="en"><p>Translated excerpts from a separate unscripted trial. Yuki has just disclosed that she is saving up to pursue photography in Tokyo.</p><p>17:12:04　Shuichi — “Um, photography… So you’re going to Tokyo. Is that your real dream?”</p><p>17:12:07　Yuki — “Yes… it is.” (Opening of her reply.)</p><p>17:12:14　Shuichi — “Photography. So you’re going to Tokyo. Is that your real dream?”</p></div>
+</details></aside></article>
+<section id="research"><div><small>02　PROTOTYPE</small><h2 lang="ja">3分間の試行で見えたこと</h2><h2 lang="en">Three minutes in the café</h2></div>
+<div lang="ja"><p>人物別の記録を持たせたQwen3.5 4Bは、自由進行2回とも食器6点を片付けました。一方、由紀が夢について答えた後、修一が同じ質問を繰り返す場面もありました。</p><p>次は、日をまたぐ記憶と信頼の変化を検証し、やがて別の店や世帯へ情報が伝わる経路を追います。家庭用PCで動く自律的な町が長期目標です。</p></div>
+<div lang="en"><p>With individual records, characters running on Qwen3.5 4B finished all six dishes in both unscripted trials. In one conversation, Shuichi repeated a question about Yuki’s dream after she had already answered it.</p><p>Next we plan to test memory and trust across days, then trace how information travels between shops and households. The long-term goal is an autonomous town running on a consumer PC.</p></div>
+</section>
+<section style="padding-top:0"><div><small>FIXED SCENARIOS　/　QWEN3.5 4B</small>
+<h2 lang="en">Did the reply fit the situation?</h2><h2 lang="ja">状況に合った返事ができたか</h2>
+<p lang="en">In a separate test, I scored six prompts under two seed settings. With individual records the owner agreed to keep a secret twice, but the employee got the closing time wrong twice.</p>
+<p lang="ja">自由進行とは別に、固定6問を2種類の乱数設定で採点しました。人物別記録を追加すると修一は2回とも守秘依頼を受け入れましたが、由紀は閉店時刻を2回とも間違えました。</p></div>
+<div><table><caption><span lang="en">Appropriate replies out of six</span><span lang="ja">適切に応じた件数（各6問）</span></caption>
+<thead><tr><th><span lang="ja">構成</span><span lang="en">Configuration</span></th><th>A</th><th>B</th></tr></thead>
+<tbody><tr><td><span lang="ja">基本構成</span><span lang="en">Baseline</span></td><td>3</td><td>1</td></tr>
+<tr><td><span lang="ja">人物別記録</span><span lang="en">Individual records</span></td><td>3</td><td>4</td></tr>
+<tr><td><span lang="ja">記録＋台詞分離</span><span lang="en">Records + separate speech generation</span></td><td>1</td><td>3</td></tr></tbody></table>
+<details><summary><span lang="ja">採点方法と限界</span><span lang="en">Method and limitations</span></summary>
+<p lang="ja">営業時間、注文訂正、雑談、仕入れの誘い、進路相談、守秘依頼が対象です。自然さ、質問との関連、状況との整合性を開発者が評価しました。少数の既知の設問で、盲検評価は未実施です。翌日まで約束を守れるかは未検証です。</p>
+<p lang="en">I checked relevance, coherence and consistency across closing hours, a changed order, small talk, a supplier visit, career advice and confidentiality. This small developer review used known prompts and no blind scoring. It cannot establish whether a promise holds the next day.</p></details></div></section>
+<section id="plan"><div><small>03　ROADMAP</small><h2 lang="en">Beyond one shift</h2><h2 lang="ja">一日の先へ</h2></div><div>
+<details open><summary><span lang="ja">01　純喫茶での短時間試験</span><span lang="en">01　Short café trials</span></summary>
+<p lang="ja">現在の試作はテキスト形式です。ゲームが時刻や作業、知覚範囲を管理し、人物が何を言い、どう動くかをローカルAIが選びます。</p><p lang="en">The current text prototype tracks time, tasks and what each person can observe. A local model chooses what each character says and does.</p></details>
+<details><summary><span lang="ja">02　翌日の記憶と信頼</span><span lang="en">02　Memory across days</span></summary>
+<p lang="ja">次の試験では、秘密を聞いた人だけを変え、翌日の言動にどう影響するかを調べます。</p><p lang="en">The next study will vary who heard a confidence and test how that changes choices the next day.</p></details>
+<details><summary><span lang="ja">03　町のつながり</span><span lang="en">03　A connected town</span></summary>
+<p lang="ja">家庭や店を加え、噂の出所と協力関係の変化を追います。登場人物が増えたときの計算負荷も検証する計画です。</p><p lang="en">Future trials will add households and shops, trace how rumors spread and measure the cost of simulating a growing community.</p></details></div></section>
+<article id="contact"><section style="color:#183d37"><div><small style="color:#88452c">04　ABOUT &amp; CONTACT</small><h2>ANIMUS Labs</h2></div>
+<div><p lang="ja">ANIMUS Labsは個人開発者 animus-ada-21 の研究開発ブランドです。研究についてのご質問や共同研究のご相談はこちらへ。</p><p lang="en">ANIMUS Labs is the independent research practice of animus-ada-21. Questions and research collaborations are welcome.</p>
+<a href="mailto:contact@rslink.bid">contact@rslink.bid</a>　<a href="https://github.com/animus-ada-21">GitHub ↗</a></div></section></article></main>
+<footer>ANIMUS Labs <span lang="ja">個人開発者の研究開発ブランド</span><span lang="en">Independent developer’s research brand</span></footer>
+<script>
+function language(code){
+ document.documentElement.lang=code;
+ document.querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',String(i===(code==='ja'?0:1))));
+}
+</script></body></html>
